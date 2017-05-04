@@ -1,4 +1,4 @@
-#Entry 2#
+Entry 2
 
 This wiki entry will cover the second half of our progress.  
 
